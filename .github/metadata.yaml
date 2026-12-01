@@ -1,0 +1,9 @@
+description: "Admittance for Swift: mechanical admittance, in metres per newton second, as a kind of quantity."
+topics:
+  - primitives
+  - quantity
+  - physics
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: atoms
