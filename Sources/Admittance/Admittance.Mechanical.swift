@@ -1,5 +1,4 @@
 extension Admittance {
-    /// Mechanical admittance: velocity per force, stored in metres per newton second.
     public enum Mechanical {}
 }
 
@@ -8,6 +7,5 @@ extension Admittance.Mechanical: Quantity.Kind {
 }
 
 extension Admittance.Mechanical {
-    /// An amount of this kind, its scalar in metres per newton second.
     public typealias Value<Scalar> = Tagged<Admittance.Mechanical, Scalar>
 }
