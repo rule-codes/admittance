@@ -1,10 +1,32 @@
 # admittance
 
-Use this package when a value is one of the kinds of admittance. `Admittance` is a namespace; each kind nested in it is a kind of quantity of quantity, and an amount of it is a `Tagged<Admittance.Kind, Scalar>`.
+Use this package when a value is one of the kinds of admittance.
 
-## Laws
+Class: atom.
 
-- `Admittance.Mechanical` is mechanical admittance: velocity per force, stored in metres per newton second, of dimension mass: -1, time: 1; make an amount with `Admittance.Mechanical.amount(_:)`.
-- Amounts of one kind add, scale and compare as quantity gives every kind; they never mix with another kind, even one of the same dimension.
-- A velocity over a force is a mechanical admittance, and a mechanical admittance times a force is a velocity.
-- A mechanical admittance is the reciprocal of a mechanical impedance: `impedance.admittance` and `admittance.impedance`.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/admittance", branch: "main")`
+- `.product(name: "Admittance", package: "admittance")`
+
+## Products
+
+- `Admittance` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### Admittance
+
+- `Admittance` (enum)
+- `Admittance.Mechanical` (enum)
+- `Admittance.Mechanical.Value` (typealias)
